@@ -1,0 +1,9 @@
+,overall,within_class
+median |r|,0.168,0.067
+mean |r|,0.203,0.097
+% of gene pairs with |r| > 0.5,5.538,1.079
+% of gene pairs with |r| > 0.7,1.071,0.411
+% of gene pairs with |r| > 0.8,0.369,0.14
+% of gene pairs with |r| > 0.9,0.048,0.007
+% of genes with >=1 partner at |r| > 0.8,34.25,16.6
+median partners per gene at |r| > 0.8,0.0,0.0

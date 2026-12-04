@@ -1,0 +1,4 @@
+model,tcga_test_accuracy,tcga_test_balanced_acc,external_accuracy,external_balanced_acc,external_f1_macro,n_external,genes_missing
+DT,0.9684,0.9744,0.9516,0.9292,0.9406,537,0
+RF,1.0,1.0,0.9907,0.984,0.9867,537,0
+XGB,1.0,1.0,0.9944,0.9911,0.9916,537,0

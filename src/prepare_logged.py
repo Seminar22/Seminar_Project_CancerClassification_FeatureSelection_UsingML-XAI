@@ -23,7 +23,7 @@ def load_raw_data() -> pd.DataFrame:
     for cancer in CANCERS:
         file_path = RAW / f"{cancer}_tpm.pkl"
         if not file_path.exists():
-            raise FileNotFoundError(f"Missing file: {file_path}")
+         raise FileNotFoundError(f"Missing file: {file_path}")
         print(f"Loading {cancer}...")
         frames.append(pd.read_pickle(file_path))
     data = pd.concat(frames, join="inner")

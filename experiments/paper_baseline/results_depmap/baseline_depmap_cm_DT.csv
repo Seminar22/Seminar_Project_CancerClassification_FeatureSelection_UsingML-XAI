@@ -1,0 +1,6 @@
+,Bowel,Breast,CNS/Brain,Lung,Skin
+Bowel,17,0,0,4,0
+Breast,3,14,1,2,0
+CNS/Brain,0,0,18,3,0
+Lung,4,0,2,12,3
+Skin,0,0,0,1,19

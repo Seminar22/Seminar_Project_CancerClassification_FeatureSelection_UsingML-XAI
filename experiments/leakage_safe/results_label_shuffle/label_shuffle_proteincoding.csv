@@ -1,0 +1,13 @@
+model,run,train_accuracy,test_accuracy,test_balanced_accuracy,test_f1_macro
+DT,real_labels,0.9848,0.9684,0.9744,0.9722
+DT,shuffled_1,0.2686,0.218,0.2572,0.1793
+DT,shuffled_2,0.2487,0.173,0.2107,0.1098
+DT,shuffled_3,0.2686,0.1564,0.1788,0.1259
+RF,real_labels,0.9982,1.0,1.0,1.0
+RF,shuffled_1,0.5554,0.2712,0.2916,0.2788
+RF,shuffled_2,0.593,0.213,0.2362,0.1955
+RF,shuffled_3,0.5842,0.1215,0.1143,0.1188
+XGB,real_labels,1.0,1.0,1.0,1.0
+XGB,shuffled_1,1.0,0.2546,0.2657,0.2514
+XGB,shuffled_2,1.0,0.1498,0.1668,0.152
+XGB,shuffled_3,1.0,0.193,0.181,0.1799

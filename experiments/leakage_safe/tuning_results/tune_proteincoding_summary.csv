@@ -1,0 +1,4 @@
+model,baseline_log_loss,tuned_log_loss,baseline_acc,tuned_acc,baseline_f1,tuned_f1,best_trial,total_sec
+DT,0.2014,0.2014,0.9767,0.9767,0.9784,0.9784,baseline,697.9
+RF,0.3092,0.0539,0.9958,0.9979,0.9957,0.9978,trial_3,481.3
+XGB,0.0108,0.0108,0.9979,0.9979,0.9979,0.9979,baseline,16355.6

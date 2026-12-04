@@ -1,0 +1,7 @@
+model,variant,recall_BRCA,recall_COAD,recall_LUAD,recall_OV
+DT,baseline,0.9323,0.9905,0.9912,0.8028
+DT,tuned,0.9699,0.9524,0.9868,0.9718
+RF,baseline,0.9925,1.0,1.0,0.9437
+RF,tuned,0.9925,1.0,1.0,0.9859
+XGB,baseline,0.9925,1.0,1.0,0.9718
+XGB,tuned,0.9925,1.0,1.0,0.9718

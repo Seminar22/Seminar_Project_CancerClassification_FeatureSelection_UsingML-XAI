@@ -1,0 +1,10 @@
+file,true,predicted,count,pct_of_true_class
+results_allgenes_cm_DT,BRCA,COAD,1,0.46
+results_allgenes_cm_DT,BRCA,LUAD,12,5.48
+results_allgenes_cm_DT,LUAD,BRCA,1,0.96
+results_allgenes_cm_DT,OV,BRCA,5,5.88
+results_allgenes_cm_RF,LUAD,BRCA,2,1.92
+results_proteincoding_cm_DT,BRCA,COAD,1,0.46
+results_proteincoding_cm_DT,BRCA,LUAD,12,5.48
+results_proteincoding_cm_DT,LUAD,BRCA,1,0.96
+results_proteincoding_cm_DT,OV,BRCA,5,5.88

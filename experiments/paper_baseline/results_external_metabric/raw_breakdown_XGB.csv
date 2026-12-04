@@ -1,0 +1,6 @@
+PAM50_Subtype,COAD,LUAD,OV,BRCA_Acc
+Basal,72,34,103,0.0
+Her2,180,8,36,0.0
+LumA,605,11,84,0.0
+LumB,443,3,29,0.0
+Normal,100,1,47,0.0

@@ -1,0 +1,13 @@
+mode,model,variant,trial,brca_acc,correct,total,mean_p_brca,brca_log_loss,fit_sec
+raw,DT,baseline,baseline,0.0,0,1756,0.0,34.5388,8.3
+raw,DT,tuned,trial_17,0.0,0,1756,0.0,34.5388,9.7
+raw,RF,baseline,baseline,0.0,0,1756,0.1298,2.0437,0.7
+raw,RF,tuned,trial_10,0.0,0,1756,0.0772,2.5627,14.4
+raw,XGB,baseline,baseline,0.0,0,1756,0.0369,3.4088,54.4
+raw,XGB,tuned,trial_8,0.0,0,1756,0.0397,3.231,169.0
+zscore_per_sample,DT,baseline,baseline,0.168,295,1756,0.1589,4.8552,8.8
+zscore_per_sample,DT,tuned,trial_17,0.0421,74,1756,0.0857,5.0936,10.0
+zscore_per_sample,RF,baseline,baseline,0.9772,1716,1756,0.3635,1.0156,0.8
+zscore_per_sample,RF,tuned,trial_10,0.93,1633,1756,0.3448,1.0713,14.7
+zscore_per_sample,XGB,baseline,baseline,0.9886,1736,1756,0.7736,0.2724,53.2
+zscore_per_sample,XGB,tuned,trial_8,0.9954,1748,1756,0.7267,0.3302,155.2

@@ -1,0 +1,7 @@
+mode,model,brca_accuracy,correct_samples,total_samples
+raw,DT,0.0,0,1756
+raw,RF,0.0,0,1756
+raw,XGB,0.0,0,1756
+zscore_per_sample,DT,0.8161,1433,1756
+zscore_per_sample,RF,0.9237,1622,1756
+zscore_per_sample,XGB,0.9487,1666,1756

@@ -1,0 +1,4 @@
+model,accuracy_mean,accuracy_std,precision_mean,precision_std,recall_mean,recall_std,f1_mean,f1_std
+DT,0.8153,0.0388,0.8348,0.0388,0.8147,0.041,0.8126,0.0433
+RF,0.8736,0.0588,0.8873,0.0468,0.8728,0.0597,0.8729,0.058
+XGB,0.9126,0.0331,0.921,0.0294,0.9117,0.0337,0.9118,0.0329

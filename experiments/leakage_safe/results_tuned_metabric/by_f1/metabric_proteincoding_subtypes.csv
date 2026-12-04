@@ -1,0 +1,13 @@
+mode,model,variant,Basal,Her2,LumA,LumB,Normal
+raw,DT,baseline,0.0,0.0,0.0,0.0,0.0
+raw,DT,tuned,0.0,0.0,0.0,0.0,0.0
+raw,RF,baseline,0.0,0.0,0.0,0.0,0.0
+raw,RF,tuned,0.0,0.0,0.0,0.0,0.0
+raw,XGB,baseline,0.0,0.0,0.0,0.0,0.0
+raw,XGB,tuned,0.0,0.0,0.0,0.0,0.0
+zscore_per_sample,DT,baseline,0.2344,0.1071,0.1514,0.2105,0.1081
+zscore_per_sample,DT,tuned,0.0335,0.0089,0.0386,0.08,0.0
+zscore_per_sample,RF,baseline,0.8756,0.9464,1.0,1.0,0.9865
+zscore_per_sample,RF,tuned,0.7703,0.7812,0.99,0.9789,0.9392
+zscore_per_sample,XGB,baseline,0.9569,0.9821,0.9957,0.9979,0.9797
+zscore_per_sample,XGB,tuned,0.9809,0.9821,1.0,1.0,1.0

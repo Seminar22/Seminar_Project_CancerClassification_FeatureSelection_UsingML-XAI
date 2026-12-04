@@ -1,0 +1,4 @@
+model,n_genes,accuracy,balanced_accuracy,precision_macro,recall_macro,f1_macro
+DT,44570,0.9684,0.9744,0.9713,0.9744,0.9722
+RF,44570,0.9967,0.9962,0.9982,0.9962,0.9971
+XGB,44570,1.0,1.0,1.0,1.0,1.0
