@@ -1,0 +1,190 @@
+threshold,model,split,class,false_positives
+0.9,DT,tcga,BRCA,0
+0.9,DT,tcga,COAD,0
+0.9,DT,tcga,LUAD,5
+0.9,DT,tcga,OV,3
+0.9,DT,tcga,THCA,0
+0.9,DT,cptac,BRCA,3
+0.9,DT,cptac,COAD,1
+0.9,DT,cptac,LUAD,2
+0.9,DT,cptac,OV,3
+0.9,RF,tcga,BRCA,0
+0.9,RF,tcga,COAD,0
+0.9,RF,tcga,LUAD,0
+0.9,RF,tcga,OV,0
+0.9,RF,tcga,THCA,0
+0.9,RF,cptac,BRCA,2
+0.9,RF,cptac,COAD,0
+0.9,RF,cptac,LUAD,0
+0.9,RF,cptac,OV,1
+0.9,XGB,tcga,BRCA,0
+0.9,XGB,tcga,COAD,0
+0.9,XGB,tcga,LUAD,0
+0.9,XGB,tcga,OV,0
+0.9,XGB,tcga,THCA,0
+0.9,XGB,cptac,BRCA,3
+0.9,XGB,cptac,COAD,0
+0.9,XGB,cptac,LUAD,0
+0.9,XGB,cptac,OV,1
+0.9,GaussianNB (default),tcga,BRCA,0
+0.9,GaussianNB (default),tcga,COAD,0
+0.9,GaussianNB (default),tcga,LUAD,0
+0.9,GaussianNB (default),tcga,OV,0
+0.9,GaussianNB (default),tcga,THCA,0
+0.9,GaussianNB (default),cptac,BRCA,1
+0.9,GaussianNB (default),cptac,COAD,0
+0.9,GaussianNB (default),cptac,LUAD,4
+0.9,GaussianNB (default),cptac,OV,1
+0.9,GaussianNB (tuned),tcga,BRCA,0
+0.9,GaussianNB (tuned),tcga,COAD,0
+0.9,GaussianNB (tuned),tcga,LUAD,0
+0.9,GaussianNB (tuned),tcga,OV,0
+0.9,GaussianNB (tuned),tcga,THCA,0
+0.9,GaussianNB (tuned),cptac,BRCA,1
+0.9,GaussianNB (tuned),cptac,COAD,0
+0.9,GaussianNB (tuned),cptac,LUAD,0
+0.9,GaussianNB (tuned),cptac,OV,1
+0.9,BernoulliNB (default),tcga,BRCA,1
+0.9,BernoulliNB (default),tcga,COAD,0
+0.9,BernoulliNB (default),tcga,LUAD,3
+0.9,BernoulliNB (default),tcga,OV,5
+0.9,BernoulliNB (default),tcga,THCA,0
+0.9,BernoulliNB (default),cptac,BRCA,5
+0.9,BernoulliNB (default),cptac,COAD,0
+0.9,BernoulliNB (default),cptac,LUAD,0
+0.9,BernoulliNB (default),cptac,OV,1
+0.9,BernoulliNB (tuned),tcga,BRCA,0
+0.9,BernoulliNB (tuned),tcga,COAD,0
+0.9,BernoulliNB (tuned),tcga,LUAD,0
+0.9,BernoulliNB (tuned),tcga,OV,0
+0.9,BernoulliNB (tuned),tcga,THCA,0
+0.9,BernoulliNB (tuned),cptac,BRCA,2
+0.9,BernoulliNB (tuned),cptac,COAD,0
+0.9,BernoulliNB (tuned),cptac,LUAD,2
+0.9,BernoulliNB (tuned),cptac,OV,1
+paper_shap0.01,DT,tcga,BRCA,3
+paper_shap0.01,DT,tcga,COAD,0
+paper_shap0.01,DT,tcga,LUAD,0
+paper_shap0.01,DT,tcga,OV,4
+paper_shap0.01,DT,tcga,THCA,0
+paper_shap0.01,DT,cptac,BRCA,4
+paper_shap0.01,DT,cptac,COAD,1
+paper_shap0.01,DT,cptac,LUAD,1
+paper_shap0.01,DT,cptac,OV,5
+paper_shap0.01,RF,tcga,BRCA,0
+paper_shap0.01,RF,tcga,COAD,0
+paper_shap0.01,RF,tcga,LUAD,0
+paper_shap0.01,RF,tcga,OV,0
+paper_shap0.01,RF,tcga,THCA,0
+paper_shap0.01,RF,cptac,BRCA,2
+paper_shap0.01,RF,cptac,COAD,0
+paper_shap0.01,RF,cptac,LUAD,0
+paper_shap0.01,RF,cptac,OV,1
+paper_shap0.01,XGB,tcga,BRCA,0
+paper_shap0.01,XGB,tcga,COAD,0
+paper_shap0.01,XGB,tcga,LUAD,0
+paper_shap0.01,XGB,tcga,OV,0
+paper_shap0.01,XGB,tcga,THCA,0
+paper_shap0.01,XGB,cptac,BRCA,1
+paper_shap0.01,XGB,cptac,COAD,2
+paper_shap0.01,XGB,cptac,LUAD,0
+paper_shap0.01,XGB,cptac,OV,1
+paper_shap0.01,GaussianNB (default),tcga,BRCA,0
+paper_shap0.01,GaussianNB (default),tcga,COAD,0
+paper_shap0.01,GaussianNB (default),tcga,LUAD,1
+paper_shap0.01,GaussianNB (default),tcga,OV,1
+paper_shap0.01,GaussianNB (default),tcga,THCA,0
+paper_shap0.01,GaussianNB (default),cptac,BRCA,1
+paper_shap0.01,GaussianNB (default),cptac,COAD,0
+paper_shap0.01,GaussianNB (default),cptac,LUAD,1
+paper_shap0.01,GaussianNB (default),cptac,OV,3
+paper_shap0.01,GaussianNB (tuned),tcga,BRCA,0
+paper_shap0.01,GaussianNB (tuned),tcga,COAD,0
+paper_shap0.01,GaussianNB (tuned),tcga,LUAD,0
+paper_shap0.01,GaussianNB (tuned),tcga,OV,0
+paper_shap0.01,GaussianNB (tuned),tcga,THCA,0
+paper_shap0.01,GaussianNB (tuned),cptac,BRCA,1
+paper_shap0.01,GaussianNB (tuned),cptac,COAD,0
+paper_shap0.01,GaussianNB (tuned),cptac,LUAD,0
+paper_shap0.01,GaussianNB (tuned),cptac,OV,2
+paper_shap0.01,BernoulliNB (default),tcga,BRCA,1
+paper_shap0.01,BernoulliNB (default),tcga,COAD,1
+paper_shap0.01,BernoulliNB (default),tcga,LUAD,4
+paper_shap0.01,BernoulliNB (default),tcga,OV,8
+paper_shap0.01,BernoulliNB (default),tcga,THCA,0
+paper_shap0.01,BernoulliNB (default),cptac,BRCA,2
+paper_shap0.01,BernoulliNB (default),cptac,COAD,1
+paper_shap0.01,BernoulliNB (default),cptac,LUAD,0
+paper_shap0.01,BernoulliNB (default),cptac,OV,4
+paper_shap0.01,BernoulliNB (tuned),tcga,BRCA,0
+paper_shap0.01,BernoulliNB (tuned),tcga,COAD,0
+paper_shap0.01,BernoulliNB (tuned),tcga,LUAD,0
+paper_shap0.01,BernoulliNB (tuned),tcga,OV,0
+paper_shap0.01,BernoulliNB (tuned),tcga,THCA,0
+paper_shap0.01,BernoulliNB (tuned),cptac,BRCA,2
+paper_shap0.01,BernoulliNB (tuned),cptac,COAD,0
+paper_shap0.01,BernoulliNB (tuned),cptac,LUAD,0
+paper_shap0.01,BernoulliNB (tuned),cptac,OV,2
+paper_share0.01pct,DT,tcga,BRCA,0
+paper_share0.01pct,DT,tcga,COAD,0
+paper_share0.01pct,DT,tcga,LUAD,0
+paper_share0.01pct,DT,tcga,OV,3
+paper_share0.01pct,DT,tcga,THCA,0
+paper_share0.01pct,DT,cptac,BRCA,1
+paper_share0.01pct,DT,cptac,COAD,1
+paper_share0.01pct,DT,cptac,LUAD,3
+paper_share0.01pct,DT,cptac,OV,3
+paper_share0.01pct,RF,tcga,BRCA,0
+paper_share0.01pct,RF,tcga,COAD,0
+paper_share0.01pct,RF,tcga,LUAD,0
+paper_share0.01pct,RF,tcga,OV,0
+paper_share0.01pct,RF,tcga,THCA,0
+paper_share0.01pct,RF,cptac,BRCA,2
+paper_share0.01pct,RF,cptac,COAD,0
+paper_share0.01pct,RF,cptac,LUAD,0
+paper_share0.01pct,RF,cptac,OV,1
+paper_share0.01pct,XGB,tcga,BRCA,0
+paper_share0.01pct,XGB,tcga,COAD,0
+paper_share0.01pct,XGB,tcga,LUAD,0
+paper_share0.01pct,XGB,tcga,OV,0
+paper_share0.01pct,XGB,tcga,THCA,0
+paper_share0.01pct,XGB,cptac,BRCA,1
+paper_share0.01pct,XGB,cptac,COAD,1
+paper_share0.01pct,XGB,cptac,LUAD,0
+paper_share0.01pct,XGB,cptac,OV,1
+paper_share0.01pct,GaussianNB (default),tcga,BRCA,0
+paper_share0.01pct,GaussianNB (default),tcga,COAD,0
+paper_share0.01pct,GaussianNB (default),tcga,LUAD,0
+paper_share0.01pct,GaussianNB (default),tcga,OV,0
+paper_share0.01pct,GaussianNB (default),tcga,THCA,0
+paper_share0.01pct,GaussianNB (default),cptac,BRCA,1
+paper_share0.01pct,GaussianNB (default),cptac,COAD,0
+paper_share0.01pct,GaussianNB (default),cptac,LUAD,4
+paper_share0.01pct,GaussianNB (default),cptac,OV,1
+paper_share0.01pct,GaussianNB (tuned),tcga,BRCA,0
+paper_share0.01pct,GaussianNB (tuned),tcga,COAD,0
+paper_share0.01pct,GaussianNB (tuned),tcga,LUAD,0
+paper_share0.01pct,GaussianNB (tuned),tcga,OV,0
+paper_share0.01pct,GaussianNB (tuned),tcga,THCA,0
+paper_share0.01pct,GaussianNB (tuned),cptac,BRCA,2
+paper_share0.01pct,GaussianNB (tuned),cptac,COAD,0
+paper_share0.01pct,GaussianNB (tuned),cptac,LUAD,1
+paper_share0.01pct,GaussianNB (tuned),cptac,OV,1
+paper_share0.01pct,BernoulliNB (default),tcga,BRCA,0
+paper_share0.01pct,BernoulliNB (default),tcga,COAD,0
+paper_share0.01pct,BernoulliNB (default),tcga,LUAD,2
+paper_share0.01pct,BernoulliNB (default),tcga,OV,1
+paper_share0.01pct,BernoulliNB (default),tcga,THCA,0
+paper_share0.01pct,BernoulliNB (default),cptac,BRCA,1
+paper_share0.01pct,BernoulliNB (default),cptac,COAD,1
+paper_share0.01pct,BernoulliNB (default),cptac,LUAD,0
+paper_share0.01pct,BernoulliNB (default),cptac,OV,2
+paper_share0.01pct,BernoulliNB (tuned),tcga,BRCA,0
+paper_share0.01pct,BernoulliNB (tuned),tcga,COAD,0
+paper_share0.01pct,BernoulliNB (tuned),tcga,LUAD,0
+paper_share0.01pct,BernoulliNB (tuned),tcga,OV,0
+paper_share0.01pct,BernoulliNB (tuned),tcga,THCA,0
+paper_share0.01pct,BernoulliNB (tuned),cptac,BRCA,2
+paper_share0.01pct,BernoulliNB (tuned),cptac,COAD,0
+paper_share0.01pct,BernoulliNB (tuned),cptac,LUAD,2
+paper_share0.01pct,BernoulliNB (tuned),cptac,OV,1

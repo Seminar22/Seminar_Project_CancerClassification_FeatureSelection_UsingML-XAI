@@ -1,0 +1,190 @@
+threshold,model,split,class,false_positives
+0.8,DT,tcga,BRCA,0
+0.8,DT,tcga,COAD,0
+0.8,DT,tcga,LUAD,0
+0.8,DT,tcga,OV,3
+0.8,DT,tcga,THCA,0
+0.8,DT,cptac,BRCA,2
+0.8,DT,cptac,COAD,1
+0.8,DT,cptac,LUAD,1
+0.8,DT,cptac,OV,3
+0.8,RF,tcga,BRCA,0
+0.8,RF,tcga,COAD,0
+0.8,RF,tcga,LUAD,0
+0.8,RF,tcga,OV,0
+0.8,RF,tcga,THCA,0
+0.8,RF,cptac,BRCA,1
+0.8,RF,cptac,COAD,0
+0.8,RF,cptac,LUAD,0
+0.8,RF,cptac,OV,1
+0.8,XGB,tcga,BRCA,0
+0.8,XGB,tcga,COAD,0
+0.8,XGB,tcga,LUAD,0
+0.8,XGB,tcga,OV,0
+0.8,XGB,tcga,THCA,0
+0.8,XGB,cptac,BRCA,2
+0.8,XGB,cptac,COAD,0
+0.8,XGB,cptac,LUAD,0
+0.8,XGB,cptac,OV,2
+0.8,GaussianNB (default),tcga,BRCA,0
+0.8,GaussianNB (default),tcga,COAD,0
+0.8,GaussianNB (default),tcga,LUAD,0
+0.8,GaussianNB (default),tcga,OV,1
+0.8,GaussianNB (default),tcga,THCA,0
+0.8,GaussianNB (default),cptac,BRCA,2
+0.8,GaussianNB (default),cptac,COAD,0
+0.8,GaussianNB (default),cptac,LUAD,5
+0.8,GaussianNB (default),cptac,OV,1
+0.8,GaussianNB (tuned),tcga,BRCA,0
+0.8,GaussianNB (tuned),tcga,COAD,0
+0.8,GaussianNB (tuned),tcga,LUAD,0
+0.8,GaussianNB (tuned),tcga,OV,0
+0.8,GaussianNB (tuned),tcga,THCA,0
+0.8,GaussianNB (tuned),cptac,BRCA,2
+0.8,GaussianNB (tuned),cptac,COAD,0
+0.8,GaussianNB (tuned),cptac,LUAD,0
+0.8,GaussianNB (tuned),cptac,OV,1
+0.8,BernoulliNB (default),tcga,BRCA,2
+0.8,BernoulliNB (default),tcga,COAD,1
+0.8,BernoulliNB (default),tcga,LUAD,2
+0.8,BernoulliNB (default),tcga,OV,6
+0.8,BernoulliNB (default),tcga,THCA,0
+0.8,BernoulliNB (default),cptac,BRCA,9
+0.8,BernoulliNB (default),cptac,COAD,0
+0.8,BernoulliNB (default),cptac,LUAD,0
+0.8,BernoulliNB (default),cptac,OV,1
+0.8,BernoulliNB (tuned),tcga,BRCA,0
+0.8,BernoulliNB (tuned),tcga,COAD,0
+0.8,BernoulliNB (tuned),tcga,LUAD,0
+0.8,BernoulliNB (tuned),tcga,OV,0
+0.8,BernoulliNB (tuned),tcga,THCA,0
+0.8,BernoulliNB (tuned),cptac,BRCA,4
+0.8,BernoulliNB (tuned),cptac,COAD,0
+0.8,BernoulliNB (tuned),cptac,LUAD,1
+0.8,BernoulliNB (tuned),cptac,OV,1
+0.9,DT,tcga,BRCA,0
+0.9,DT,tcga,COAD,0
+0.9,DT,tcga,LUAD,5
+0.9,DT,tcga,OV,3
+0.9,DT,tcga,THCA,0
+0.9,DT,cptac,BRCA,3
+0.9,DT,cptac,COAD,1
+0.9,DT,cptac,LUAD,2
+0.9,DT,cptac,OV,3
+0.9,RF,tcga,BRCA,0
+0.9,RF,tcga,COAD,0
+0.9,RF,tcga,LUAD,0
+0.9,RF,tcga,OV,0
+0.9,RF,tcga,THCA,0
+0.9,RF,cptac,BRCA,2
+0.9,RF,cptac,COAD,0
+0.9,RF,cptac,LUAD,0
+0.9,RF,cptac,OV,1
+0.9,XGB,tcga,BRCA,0
+0.9,XGB,tcga,COAD,0
+0.9,XGB,tcga,LUAD,0
+0.9,XGB,tcga,OV,0
+0.9,XGB,tcga,THCA,0
+0.9,XGB,cptac,BRCA,3
+0.9,XGB,cptac,COAD,0
+0.9,XGB,cptac,LUAD,0
+0.9,XGB,cptac,OV,1
+0.9,GaussianNB (default),tcga,BRCA,0
+0.9,GaussianNB (default),tcga,COAD,0
+0.9,GaussianNB (default),tcga,LUAD,0
+0.9,GaussianNB (default),tcga,OV,0
+0.9,GaussianNB (default),tcga,THCA,0
+0.9,GaussianNB (default),cptac,BRCA,1
+0.9,GaussianNB (default),cptac,COAD,0
+0.9,GaussianNB (default),cptac,LUAD,4
+0.9,GaussianNB (default),cptac,OV,1
+0.9,GaussianNB (tuned),tcga,BRCA,0
+0.9,GaussianNB (tuned),tcga,COAD,0
+0.9,GaussianNB (tuned),tcga,LUAD,0
+0.9,GaussianNB (tuned),tcga,OV,0
+0.9,GaussianNB (tuned),tcga,THCA,0
+0.9,GaussianNB (tuned),cptac,BRCA,1
+0.9,GaussianNB (tuned),cptac,COAD,0
+0.9,GaussianNB (tuned),cptac,LUAD,0
+0.9,GaussianNB (tuned),cptac,OV,1
+0.9,BernoulliNB (default),tcga,BRCA,1
+0.9,BernoulliNB (default),tcga,COAD,0
+0.9,BernoulliNB (default),tcga,LUAD,3
+0.9,BernoulliNB (default),tcga,OV,5
+0.9,BernoulliNB (default),tcga,THCA,0
+0.9,BernoulliNB (default),cptac,BRCA,5
+0.9,BernoulliNB (default),cptac,COAD,0
+0.9,BernoulliNB (default),cptac,LUAD,0
+0.9,BernoulliNB (default),cptac,OV,1
+0.9,BernoulliNB (tuned),tcga,BRCA,0
+0.9,BernoulliNB (tuned),tcga,COAD,0
+0.9,BernoulliNB (tuned),tcga,LUAD,0
+0.9,BernoulliNB (tuned),tcga,OV,0
+0.9,BernoulliNB (tuned),tcga,THCA,0
+0.9,BernoulliNB (tuned),cptac,BRCA,2
+0.9,BernoulliNB (tuned),cptac,COAD,0
+0.9,BernoulliNB (tuned),cptac,LUAD,2
+0.9,BernoulliNB (tuned),cptac,OV,1
+0.95,DT,tcga,BRCA,0
+0.95,DT,tcga,COAD,0
+0.95,DT,tcga,LUAD,0
+0.95,DT,tcga,OV,3
+0.95,DT,tcga,THCA,0
+0.95,DT,cptac,BRCA,1
+0.95,DT,cptac,COAD,1
+0.95,DT,cptac,LUAD,3
+0.95,DT,cptac,OV,3
+0.95,RF,tcga,BRCA,0
+0.95,RF,tcga,COAD,0
+0.95,RF,tcga,LUAD,0
+0.95,RF,tcga,OV,0
+0.95,RF,tcga,THCA,0
+0.95,RF,cptac,BRCA,1
+0.95,RF,cptac,COAD,0
+0.95,RF,cptac,LUAD,0
+0.95,RF,cptac,OV,1
+0.95,XGB,tcga,BRCA,0
+0.95,XGB,tcga,COAD,0
+0.95,XGB,tcga,LUAD,0
+0.95,XGB,tcga,OV,0
+0.95,XGB,tcga,THCA,0
+0.95,XGB,cptac,BRCA,4
+0.95,XGB,cptac,COAD,0
+0.95,XGB,cptac,LUAD,0
+0.95,XGB,cptac,OV,1
+0.95,GaussianNB (default),tcga,BRCA,0
+0.95,GaussianNB (default),tcga,COAD,0
+0.95,GaussianNB (default),tcga,LUAD,2
+0.95,GaussianNB (default),tcga,OV,0
+0.95,GaussianNB (default),tcga,THCA,0
+0.95,GaussianNB (default),cptac,BRCA,1
+0.95,GaussianNB (default),cptac,COAD,0
+0.95,GaussianNB (default),cptac,LUAD,4
+0.95,GaussianNB (default),cptac,OV,1
+0.95,GaussianNB (tuned),tcga,BRCA,0
+0.95,GaussianNB (tuned),tcga,COAD,0
+0.95,GaussianNB (tuned),tcga,LUAD,0
+0.95,GaussianNB (tuned),tcga,OV,0
+0.95,GaussianNB (tuned),tcga,THCA,0
+0.95,GaussianNB (tuned),cptac,BRCA,1
+0.95,GaussianNB (tuned),cptac,COAD,0
+0.95,GaussianNB (tuned),cptac,LUAD,1
+0.95,GaussianNB (tuned),cptac,OV,1
+0.95,BernoulliNB (default),tcga,BRCA,1
+0.95,BernoulliNB (default),tcga,COAD,0
+0.95,BernoulliNB (default),tcga,LUAD,4
+0.95,BernoulliNB (default),tcga,OV,4
+0.95,BernoulliNB (default),tcga,THCA,0
+0.95,BernoulliNB (default),cptac,BRCA,3
+0.95,BernoulliNB (default),cptac,COAD,1
+0.95,BernoulliNB (default),cptac,LUAD,0
+0.95,BernoulliNB (default),cptac,OV,2
+0.95,BernoulliNB (tuned),tcga,BRCA,0
+0.95,BernoulliNB (tuned),tcga,COAD,0
+0.95,BernoulliNB (tuned),tcga,LUAD,0
+0.95,BernoulliNB (tuned),tcga,OV,0
+0.95,BernoulliNB (tuned),tcga,THCA,0
+0.95,BernoulliNB (tuned),cptac,BRCA,1
+0.95,BernoulliNB (tuned),cptac,COAD,0
+0.95,BernoulliNB (tuned),cptac,LUAD,2
+0.95,BernoulliNB (tuned),cptac,OV,1

@@ -1,0 +1,13 @@
+{
+  "GaussianNB": {
+    "var_smoothing": 0.01,
+    "cv_f1_mean": 0.9964,
+    "cv_log_loss_mean": 0.0398
+  },
+  "BernoulliNB": {
+    "alpha": 0.01,
+    "threshold": "q75",
+    "cv_f1_mean": 0.9949,
+    "cv_log_loss_mean": 0.0388
+  }
+}
